@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auravilla Perfume</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      background: #0f0f0f;
+      color: #ffffff;
+    }
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: radial-gradient(circle at top, #1c1c1c, #000000);
+    }
+    h1 {
+      font-size: 64px;
+      letter-spacing: 3px;
+      margin: 0;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 300;
+      letter-spacing: 4px;
+      margin-top: 10px;
+      color: #c9a24d;
+    }
+    .tagline {
+      margin-top: 20px;
+      font-size: 16px;
+      color: #bfbfbf;
+    }
+    section {
+      padding: 80px 20px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+    section h3 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #c9a24d;
+    }
+    section p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #d0d0d0;
+    }
+    footer {
+      padding: 30px;
+      text-align: center;
+      background: #000000;
+      font-size: 14px;
+      color: #777;
+    }
+    .btn {
+      margin-top: 30px;
+      padding: 12px 28px;
+      border: 1px solid #c9a24d;
+      color: #c9a24d;
+      text-decoration: none;
+      letter-spacing: 2px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #c9a24d;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AURAVILLA</h1>
+    <h2>PERFUME</h2>
+    <p class="tagline">A signature of aura. A mark of elegance.</p>
+    <a href="#about" class="btn">COMING SOON</a>
+  </header>
+
+  <section id="about">
+    <h3>About Auravilla</h3>
+    <p>
+      Auravilla is a modern fragrance brand built on the idea of aura, identity, and timeless elegance.
+      Each scent is designed to leave a lasting impression — subtle, confident, and unforgettable.
+    </p>
+  </section>
+
+  <section>
+    <h3>Our Philosophy</h3>
+    <p>
+      We believe perfume is more than a fragrance. It is an extension of personality.
+      Auravilla blends simplicity with bold character, crafted for those who define their own presence.
+    </p>
+  </section>
+
+  <footer>
+    © 2026 Auravilla Perfume · All Rights Reserved
+  </footer>
+
+</body>
+</html>
